@@ -5,7 +5,7 @@
 class Osy < Formula
   desc "Osy# local runtime and CLI (osy + osyrin)"
   homepage "https://osysharp.com"
-  version "0.30.0"
+  version "0.30.1"
   # Osyrin's licence terms: free to use, proprietary (card cli-licence-terms, owner 2026-10-19). Homebrew's license field takes
   # SPDX identifiers only, and :cannot_represent is its word for terms SPDX has no identifier for. The terms themselves are
   # LICENSE.txt, carried in the archive and installed into the prefix.
@@ -14,18 +14,18 @@ class Osy < Formula
   # Apple silicon only: there is no Intel Mac build after 0.14.6 (owner, 2026-10-21), and Homebrew says so on an Intel Mac.
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/osysharp/cli/releases/download/v0.30.0/osy-macos-arm64.tar.gz"
-    sha256 "f14dd39e2e40e0b00211318e44c009a18c3c2371823bd85adad205e03896fbb4"
+    url "https://github.com/osysharp/cli/releases/download/v0.30.1/osy-macos-arm64.tar.gz"
+    sha256 "e68b11fc76f4d046cd0cde31ca244280a74e356daf0c33927debc10ee31c9d30"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/osysharp/cli/releases/download/v0.30.0/osy-linux-arm64.tar.gz"
-      sha256 "44198d9359ed4ef127c824c5419c154fd68540ea0ab58468015d317d9923427d"
+      url "https://github.com/osysharp/cli/releases/download/v0.30.1/osy-linux-arm64.tar.gz"
+      sha256 "a9edc0c1a45fe5702fa4db4a22c50d080ade0409a57551fd25f184a5444960c1"
     end
     on_intel do
-      url "https://github.com/osysharp/cli/releases/download/v0.30.0/osy-linux-x64.tar.gz"
-      sha256 "a48d4a3ae00654de45bc1542a05d56a8a5d19228546bba71fe80dfc70e07bef2"
+      url "https://github.com/osysharp/cli/releases/download/v0.30.1/osy-linux-x64.tar.gz"
+      sha256 "8b27e1d773fd65c1f512092061bb39de07e928129fda84376389887d2e2295cd"
     end
   end
 
